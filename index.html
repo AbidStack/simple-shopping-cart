@@ -46,11 +46,11 @@
 
     
     <!-- simple shopping cart -->
-    <div class="flex justify-between">
+    <div class="md:flex md:justify-between md:gap-10 sm:grid">
         
         <!-- add item -->
         
-        <div class="items-center text-center">
+        <div class="items-center text-center w-full  mb-10 border px-[5%] py-[10%] rounded-2xl">
             
             <input type="text" name="item-name" id="item-name" placeholder="item-name" class="p-2 rounded-4xl text-center"><br><br>
             <input type="text" name="item-quantity" id="item-quantity" placeholder="item-quantity" class="p-2 rounded-4xl text-center"><br><br>
@@ -59,8 +59,10 @@
         </div>
         
         <!-- show item  -->
-        <div>
-            <ul id="item-container"></ul>
+        <div class="items-center text-center w-full border border-white">
+            <h1 class="text-2xl">Product List</h1>
+            <ul id="item-container" class="my-auto">
+            </ul>
         </div>
     </div>
 
