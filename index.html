@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+
+    <!-- daisy ui + tailwind cdn -->
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- stylesheet  -->
+    <link rel="stylesheet" href="./style.css" type="text/css">
+
+    <!-- style -->
+    <style>
+        button {
+            border: 1px solid;
+            border-color: white;
+            color: aqua;
+            padding: 16px;
+            border-radius: 9999px;
+        }
+    </style>
+
+</head>
+
+<body class="h-screen border bg-black text-white p-10">
+
+    <!-- local-storage JS file's HTML Code  -->
+
+    <div class="items-center text-center hidden">
+
+        <button onclick="setNumberToLS()">Set A Number to Local Storage</button><br><br>
+        <button onclick="getNumberFromLS()">Get the Random Number from Local Storage</button><br><br>
+        <p id="show-random=Number"></p><br>
+        <button onclick="setPersontoLS()">Set Person Object to Local Storage</button><br><br>
+        <button onclick="showPersonDetails()">Get Person details from Location Storage</button><br><br>
+        <button onclick="updatePersonName()">Update Person Name</button>
+
+        <script src="js/local-storage.js"></script>
+    </div>
+
+    
+    <!-- simple shopping cart -->
+    <div class="flex justify-between">
+        
+        <!-- add item -->
+        
+        <div class="items-center text-center">
+            
+            <input type="text" name="item-name" id="item-name" placeholder="item-name" class="p-2 rounded-4xl text-center"><br><br>
+            <input type="text" name="item-quantity" id="item-quantity" placeholder="item-quantity" class="p-2 rounded-4xl text-center"><br><br>
+            <button type="submit" onclick="loadData()">Add to Cart</button>
+            
+        </div>
+        
+        <!-- show item  -->
+        <div>
+            <ul id="item-container"></ul>
+        </div>
+    </div>
+
+    <script src="js/local-storage.js"></script>
+    
+    <!-- local-storage JS file's HTML Code ends here -->
+    
+    <script src="index.js"></script>
+    
+</body>
+
+</html>
